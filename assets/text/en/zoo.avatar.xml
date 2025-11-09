@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <language>
- <item name="zoo.avatar.heads"><![CDATA[Postav si zde svého vlastního avatara a ukaž se tak svým přátelům! Už máš zvoleno pohlaví? Tak se ještě rozhodni pro vzhled tváře!]]></item>
- <item name="zoo.avatar.eyes"><![CDATA[Oko, do duše okno! Které pasují k tobě?]]></item>
- <item name="zoo.avatar.mouths"><![CDATA[Usmívat se, řehtat se, šklebit... Tvoje pusa ostatním ukáže, jak se ti vede!]]></item>
- <item name="zoo.avatar.hair"><![CDATA[Barva a účes mohou tvůj vzhled zcela změnit!]]></item>
- <item name="zoo.avatar.hats"><![CDATA[S pokrývkou hlavy vypadáš důležitě!]]></item>
- <item name="zoo.avatar.clothes"><![CDATA[Tady si vyber vhodný obleček do zoo.]]></item>
+ <item name="zoo.avatar.heads"><![CDATA[Build your own avatar here and show it to your friends! Have you already chosen your gender? Then decide on the look of your face!]]></item>
+ <item name="zoo.avatar.eyes"><![CDATA[The eye, the window to the soul! Which ones fit you?]]></item>
+ <item name="zoo.avatar.mouths"><![CDATA[Smile, laugh, grimace... Your mouth will show others how you are doing!]]></item>
+ <item name="zoo.avatar.hair"><![CDATA[Color and hairstyle can completely change your look!]]></item>
+ <item name="zoo.avatar.hats"><![CDATA[With a head covering you look important!]]></item>
+ <item name="zoo.avatar.clothes"><![CDATA[Here you can choose a suitable outfit for the zoo.]]></item>
 </language>
