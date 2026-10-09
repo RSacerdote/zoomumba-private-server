@@ -3,7 +3,7 @@
   <category name="zoo.premium">
     <category name="zoo.premium.title">
       <item name="zoo.premium.title.0"><![CDATA[Representative David]]></item>
-      <item name="zoo.premium.title.1"><![CDATA[Krmic Honza]]></item>
+      <item name="zoo.premium.title.1"><![CDATA[Honza the Feeder]]></item>
       <item name="zoo.premium.title.2"><![CDATA[Power supply Pavel]]></item>
       <item name="zoo.premium.title.3"><![CDATA[Cleaner Slavek]]></item>
       <item name="zoo.premium.title.4"><![CDATA[Breeder Soňa]]></item>
@@ -64,7 +64,7 @@
       <item name="zoo.premium.infoText.123"><![CDATA[Exchange small bats for sour ones to unlock new Halloween rewards.]]></item>
       <item name="zoo.premium.infoText.124"><![CDATA[Exchange little bats for sweets to unlock new Halloween rewards.]]></item>
       <item name="zoo.premium.infoText.128"><![CDATA[Buy this cake to get the birthday upgrade for your enclosures faster. This will give you more balloons and you can also get more birthday prizes.]]></item>
-      <item name="zoo.premium.infoText.130"><![CDATA[Buy the Coastal Zoo expansion with Zoo Dollars.]]></item>
+      <item name="zoo.premium.infoText.130"><![CDATA[Buy the Coastal Zoo expansion with Zoodollars.]]></item>
       <item name="zoo.premium.infoText.132"><![CDATA[Get the Undersea World expansion with Zoodollars.]]></item>
       <item name="zoo.premium.infoText.2001"><![CDATA[This water barrel is a nice addition to the zoo and will add a rustic feel.]]></item>
       <item name="zoo.premium.infoText.2002"><![CDATA[What a giant! This water tower will be visible from far and wide.]]></item>
@@ -90,7 +90,7 @@
     </category>
     <category name="zoo.premium.assist.title">
       <item name="zoo.premium.assist.title.0"><![CDATA[Representative David]]></item>
-      <item name="zoo.premium.assist.title.1"><![CDATA[Krmic Honza]]></item>
+      <item name="zoo.premium.assist.title.1"><![CDATA[Honza the Feeder]]></item>
       <item name="zoo.premium.assist.title.2"><![CDATA[Power supply Pavel]]></item>
       <item name="zoo.premium.assist.title.3"><![CDATA[Cleaner Slavek]]></item>
       <item name="zoo.premium.assist.title.4"><![CDATA[Breeder Soňa]]></item>

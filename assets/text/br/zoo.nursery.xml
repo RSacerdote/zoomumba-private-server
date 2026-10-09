@@ -14,7 +14,7 @@
     </category>
     <category name="zoo.nursery.layer">
       <item name="zoo.nursery.layer.inProgress.title"><![CDATA[Criação de animais]]></item>
-      <item name="zoo.nursery.layer.inProgress.text"><![CDATA[Tento prcek bude ihned odchován:]]></item>
+      <item name="zoo.nursery.layer.inProgress.text"><![CDATA[Este filhote será criado imediatamente:]]></item>
       <item name="zoo.nursery.layer.inProgress.time"><![CDATA[Tempo restante:]]></item>
       <item name="zoo.nursery.layer.instantRaise.title"><![CDATA[Levante imediatamente]]></item>
       <item name="zoo.nursery.layer.instantRaise.text"><![CDATA[Antes que você perceba, seu pequeno já será um adulto!]]></item>

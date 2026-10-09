@@ -87,8 +87,8 @@
     <item name="zoo.tooltip.powerup.xpBonus100"><![CDATA[Reforço BZ 100%]]></item>
     <item name="zoo.tooltip.powerup.pawprintBonus30"><![CDATA[30% de reforço para as patas]]></item>
     <item name="zoo.tooltip.powerup.pawprintBonus100"><![CDATA[100% reforçador de patas]]></item>
-    <item name="zoo.tooltip.powerup.ppBonus30"><![CDATA[Booster de 30% em zoocoins]]></item>
-    <item name="zoo.tooltip.powerup.ppBonus100"><![CDATA[Impulsionador de zoocoin de 100%]]></item>
+    <item name="zoo.tooltip.powerup.ppBonus30"><![CDATA[Booster de 30% de zoogros]]></item>
+    <item name="zoo.tooltip.powerup.ppBonus100"><![CDATA[Booster de 100% de zoogros]]></item>
     <item name="zoo.tooltip.powerup.xpPack"><![CDATA[Pacote POI]]></item>
     <item name="zoo.tooltip.powerup.pawprintPack"><![CDATA[Pacote de patas]]></item>
     <item name="zoo.tooltip.powerup.button.open"><![CDATA[Abra o menu bônus]]></item>
@@ -186,7 +186,7 @@
       <item name="zoo.tooltip.collectables.assistantsPage"><![CDATA[Assistentes]]></item>
     </category>
     <category name="zoo.tooltip.hud">
-      <item name="zoo.tooltip.hud.money"><![CDATA[Você pode ver quantos<br>Zoo Dollars e Pet Pennies você possui atualmente aqui.]]></item>
+      <item name="zoo.tooltip.hud.money"><![CDATA[Você pode ver quantos<br>Zoodólares e Zoogros você possui atualmente aqui.]]></item>
       <item name="zoo.tooltip.hud.specials"><![CDATA[Lá você poderá ver quantas ferramentas e peões possui.]]></item>
       <item name="zoo.tooltip.hud.options"><![CDATA[Clique para abrir as configurações.]]></item>
       <item name="zoo.tooltip.hud.xp"><![CDATA[Você tem atualmente %currentxp% ZP.<br>Você ainda precisa de %xp% ZP para subir de nível.]]></item>

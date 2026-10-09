@@ -72,7 +72,7 @@
           token: '{{token}}',
           apiHost: '{{ SITE.api_host }}',
           cdnHost: '{{ SITE.cdn_host }}',
-          locale: 'cs',
+          locale: '{{ LOCALE }}',
           preCv: 'largeplanes', // Don't remove this, it will make the preloader disappear. Please DON'T ASK ME WHY, just do it xDD
           isHTTPS: '{{ SITE.is_https|int }}',
           eventStreamContext: "",
@@ -92,7 +92,7 @@
           allowFullscreen: 'true',
           allowScriptAccess: 'always',
           bgcolor: '#FFFFFF',
-	  wmode: 'transparent'
+	  wmode: 'opaque' // 'transparent' makes the player (and Ruffle) composite every frame with the page
       };
       
       var flashAttributes = {

@@ -44,7 +44,7 @@
       <item name="zoo.quests.achievements.individual.1.requirement"><![CDATA[They cuddled with their %val%-mal animals.]]></item>
       <item name="zoo.quests.achievements.individual.2.requirement"><![CDATA[Own %val% of animals.]]></item>
       <item name="zoo.quests.achievements.individual.3.requirement"><![CDATA[Raise %val% of babies.]]></item>
-      <item name="zoo.quests.achievements.individual.4.requirement"><![CDATA[Collect %val% times the income in zoogross for your buildings.]]></item>
+      <item name="zoo.quests.achievements.individual.4.requirement"><![CDATA[Collect %val% times the income in zoogros for your buildings.]]></item>
       <item name="zoo.quests.achievements.individual.5.requirement"><![CDATA[Feed %val%-times pieces of meat.]]></item>
       <item name="zoo.quests.achievements.individual.6.requirement"><![CDATA[Display %val% trash can.]]></item>
       <item name="zoo.quests.achievements.individual.7.requirement"><![CDATA[Feed %val% grain.]]></item>

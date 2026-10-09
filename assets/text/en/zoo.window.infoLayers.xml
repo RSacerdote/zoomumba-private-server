@@ -198,7 +198,7 @@
     <category name="zoo.window.infoLayers.christmas2012Layer">
       <item name="zoo.window.infoLayers.christmas2012Layer.layer1.bubble1"><![CDATA[Deliver the chicks. Every light on means more great prizes!]]></item>
       <item name="zoo.window.infoLayers.christmas2012Layer.layer1.bubble2"><![CDATA[Deliver the candied apples. Every light on means more great prizes!]]></item>
-      <item name="zoo.window.infoLayers.christmas2012Layer.layer2.bubble"><![CDATA[Sell ​​your animals for zoogrosh and light up the Christmas tree!]]></item>
+      <item name="zoo.window.infoLayers.christmas2012Layer.layer2.bubble"><![CDATA[Sell ​​your animals for zoogros and light up the Christmas tree!]]></item>
       <item name="zoo.window.infoLayers.christmas2012Layer.singleplayer.success"><![CDATA[Good job! Everything is lit up and you've collected all the rewards!]]></item>
       <item name="zoo.window.infoLayers.christmas2012Layer.multiplayer.success"><![CDATA[Congratulations! Together we lit up the entire Christmas tree and collected great prizes!]]></item>
     </category>
@@ -213,14 +213,14 @@
       <item name="zoo.window.infoLayers.valentines2013Comic.layer1.bubble"><![CDATA[Welcome to the Valentine's Day event! From February 14th to 25th, get ready for some serious romance! Play our Valentine's Day game and win great prizes!]]></item>
       <item name="zoo.window.infoLayers.valentines2013Comic.layer2.content"><![CDATA[Take care of your animals, collect cupcakes, heart balloons and greeting cards. Go through the playing field step by step and get rewards along the way. The main prize will be storks for your zoo!]]></item>
       <item name="zoo.window.infoLayers.valentines2013Comic.layer3.content"><![CDATA[Play as many rounds as you want. You'll need more pop-up items, but it'll increase your chances of getting more rewards!]]></item>
-      <item name="zoo.window.infoLayers.valentines2013Comic.multiplayer.bubble"><![CDATA[Don't forget: all zoo directors play together. Sell animals from your inventory for zoogross. Work your way to the top of the plush mountain, where margay cats await as your reward!]]></item>
+      <item name="zoo.window.infoLayers.valentines2013Comic.multiplayer.bubble"><![CDATA[Don't forget: all zoo directors play together. Sell animals from your inventory for zoogros. Work your way to the top of the plush mountain, where margay cats await as your reward!]]></item>
       <item name="zoo.window.infoLayers.valentines.multiplayer.success"><![CDATA[Congratulations! You've reached the heights of the plush pile and won rewards along the way.]]></item>
     </category>
     <category name="zoo.window.infoLayers.easterEvent2013Comic">
       <item name="zoo.window.infoLayers.easterEvent2013Comic.layer1.bubble"><![CDATA[Welcome to the Easter Zoo Event! From March 27th to April 8th, your zoo will transform into a colorful rainbow! Collect colorful chicks in our Easter game and exchange them for great prizes!]]></item>
       <item name="zoo.window.infoLayers.easterEvent2013Comic.layer2.content"><![CDATA[Take care of your animals and collect colorful chicks as you work! Go step by step across the playing field and collect all the rewards along the way. The main prize will be an emu!]]></item>
       <item name="zoo.window.infoLayers.easterEvent2013Comic.layer3.content"><![CDATA[Play as many rounds as you want. Get great prizes in every round.]]></item>
-      <item name="zoo.window.infoLayers.easterEvent2013Comic.multiplayer.bubble"><![CDATA[Don't forget: all zoo directors play together. Sell animals from your inventory for zoogross. Reach the top of the plush pile and if you do, you'll win a sweet pair of anteaters!]]></item>
+      <item name="zoo.window.infoLayers.easterEvent2013Comic.multiplayer.bubble"><![CDATA[Don't forget: all zoo directors play together. Sell animals from your inventory for zoogros. Reach the top of the plush pile and if you do, you'll win a sweet pair of anteaters!]]></item>
       <item name="zoo.window.infoLayers.easterEvent2013.multiplayer.intro"><![CDATA[Sell ​​the animals in your inventory and climb the plush mountain together.]]></item>
       <item name="zoo.window.infoLayers.easterEvent2013.multiplayer.success"><![CDATA[Congratulations! You've reached the heights of the plush pile and won rewards along the way.]]></item>
     </category>
@@ -319,7 +319,7 @@
       <item name="zoo.window.infoLayers.craftingComic.layer1.bubble"><![CDATA[Hi, I'm Inga Neer. I'll help you craft new items using raw materials. But first, you need a blueprint. Building blueprints are available and can be found throughout the zoo: when leveling up, from puzzle pieces and awards, from collections, on safari, or on the wheel of fortune.]]></item>
       <item name="zoo.window.infoLayers.craftingComic.layer2.content"><![CDATA[All building plans are stored in the workshop. Simply open the category to see what plans you already have.]]></item>
       <item name="zoo.window.infoLayers.craftingComic.layer3.content"><![CDATA[A green check mark will show you if you have all the ingredients. If so, then you can start!]]></item>
-      <item name="zoo.window.infoLayers.craftingComic.layer4.content"><![CDATA[If you want your workers to hurry up, try the "Craftsman Booster". Throw it in there and now they'll work twice as fast! Using Zoo Dollars, you can finish production in no time.]]></item>
+      <item name="zoo.window.infoLayers.craftingComic.layer4.content"><![CDATA[If you want your workers to hurry up, try the "Craftsman Booster". Throw it in there and now they'll work twice as fast! Using Zoodollars, you can finish production in no time.]]></item>
     </category>
     <category name="zoo.window.infoLayers.recylingcraftingunlock">
       <item name="zoo.window.infoLayers.recylingcraftingunlock.info"><![CDATA[Recycle the waste in your zoo and build something new! The recycling facility and workshop are now available. Click on the blue elephant: You can find the buildings in the control center.]]></item>

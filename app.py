@@ -91,6 +91,10 @@ else:
 
 port = 5050
 
+# Seconds the browser may cache /assets/ files (the cv hashes in data/cvs.json.def
+# never change, so this is the only thing that makes edited assets show up again)
+ASSETS_MAX_AGE = 3600
+
 app = Flask(__name__, template_folder=TEMPLATES_DIR)
 
 # Public URLs (PUBLIC_URL / ASSETS_URL / TRUST_PROXY) - see utils/siteConfig.py
@@ -142,14 +146,16 @@ userUtils.set_total_user_count(auth_db.estimated_document_count())
 ##########
 print(" [+] Configuring server routes...")
 
+def get_locale():
+    """The site/game language: ?locale=, else the one saved in the session, else English."""
+    for locale in (request.args.get("locale"), session.get("locale")):
+        if locale in constantsUtils.LANGUAGES and locale in langstrings:
+            return locale
+    return "en"
+
 @app.route('/')
 def homepage():
-    locale = request.args.get('locale')
-    if not locale:
-        if "locale" in session:
-            locale = session["locale"]
-        else:
-            locale = "en"
+    locale = get_locale()
     session["locale"] = locale
 
     action = request.args.get('action')
@@ -191,13 +197,7 @@ def authenticate():
 @app.route('/register', methods=['POST'])
 def register():
     msg = ''
-    if not request.args.get('locale'):
-        if "locale" in session:
-            locale = session["locale"]
-        else:
-            locale = "en"
-    else:
-        locale = request.args.get('locale')
+    locale = get_locale()
     
     username = request.form['username']
     password = request.form['password']
@@ -291,7 +291,7 @@ def gamepage():
     tutT = json_data["zoo"]["uObj"]["tutT"]
     token = json_data["token"]
 
-    return render_template("play.html", tutS=tutS, tutT=tutT, userid=session["userid"], token=token)
+    return render_template("play.html", tutS=tutS, tutT=tutT, userid=session["userid"], token=token, LOCALE=get_locale())
 
 @app.route("/emulate/<user_id>")
 @auth.login_required
@@ -304,7 +304,7 @@ def emulate(user_id):
     token = json_data["token"]
     session["token"] = token
 
-    return render_template("play.html", tutS=tutS, tutT=tutT, userid=user_id, token=token)
+    return render_template("play.html", tutS=tutS, tutT=tutT, userid=user_id, token=token, LOCALE=get_locale())
 
 @app.route("/admin")
 @auth.login_required
@@ -356,7 +356,9 @@ def crossdomain():
 
 @app.route("/assets/<path:path>")
 def static_assets_loader(path):
-    return send_from_directory(ASSETS_DIR, path)
+    # Let the browser keep the ~1500 game asset files for a while instead of asking
+    # for every one of them again on each load (off in local dev so changes show up)
+    return send_from_directory(ASSETS_DIR, path, max_age=0 if LOCAL_DEV_MODE else ASSETS_MAX_AGE)
     
 
 @app.route("/templates/styles/<path:path>")
@@ -507,4 +509,5 @@ if __name__ == '__main__':
     print(" [+] Running server...")
 
     app.secret_key = 'my-zoomumba-key'
-    app.run(host=host, port=port, debug=True)
+    # The debugger/reloader makes every request slower; only use it for local development
+    app.run(host=host, port=port, debug=LOCAL_DEV_MODE, threaded=True)

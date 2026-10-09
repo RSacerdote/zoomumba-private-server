@@ -12,7 +12,7 @@
     <item name="zoo.window.bank.button.cashaction.title"><![CDATA[Cash for<br>Action]]></item>
     <item name="zoo.window.bank.button.cashaction.info"><![CDATA[Need a financial boost? Here you’ll find great offers! Choose a provider and get zoodollars!]]></item>
     <item name="zoo.window.bank.currency.title"><![CDATA[Exchange office]]></item>
-    <item name="zoo.window.bank.currency.info"><![CDATA[Exchange your zoodollars for zoogroshes and build up enough reserves in your account.]]></item>
+    <item name="zoo.window.bank.currency.info"><![CDATA[Exchange your zoodollars for zoogros and build up enough reserves in your account.]]></item>
     <item name="zoo.window.bank.exchange.btnLabel"><![CDATA[Exchange]]></item>
   </category>
 </language>

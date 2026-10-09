@@ -12,7 +12,7 @@
     <item name="zoo.window.bank.button.cashaction.title"><![CDATA[Dinheiro por ação]]></item>
     <item name="zoo.window.bank.button.cashaction.info"><![CDATA[Precisa de uma ajuda financeira? Aqui você encontra ótimas ofertas! Escolha um provedor e ganhe zoodollars!]]></item>
     <item name="zoo.window.bank.currency.title"><![CDATA[Casa de câmbio]]></item>
-    <item name="zoo.window.bank.currency.info"><![CDATA[Troque seus zoodólares por zoogroshes e acumule reservas suficientes em sua conta.]]></item>
+    <item name="zoo.window.bank.currency.info"><![CDATA[Troque seus zoodólares por zoogros e acumule reservas suficientes em sua conta.]]></item>
     <item name="zoo.window.bank.exchange.btnLabel"><![CDATA[Intercâmbio]]></item>
   </category>
 </language>

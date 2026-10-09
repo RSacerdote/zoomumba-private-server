@@ -87,8 +87,8 @@
     <item name="zoo.tooltip.powerup.xpBonus100"><![CDATA[100% BZ booster]]></item>
     <item name="zoo.tooltip.powerup.pawprintBonus30"><![CDATA[30% paw booster]]></item>
     <item name="zoo.tooltip.powerup.pawprintBonus100"><![CDATA[100% paw booster]]></item>
-    <item name="zoo.tooltip.powerup.ppBonus30"><![CDATA[30% zoocoin booster]]></item>
-    <item name="zoo.tooltip.powerup.ppBonus100"><![CDATA[100% zoocoin booster]]></item>
+    <item name="zoo.tooltip.powerup.ppBonus30"><![CDATA[30% zoogros booster]]></item>
+    <item name="zoo.tooltip.powerup.ppBonus100"><![CDATA[100% zoogros booster]]></item>
     <item name="zoo.tooltip.powerup.xpPack"><![CDATA[POI package]]></item>
     <item name="zoo.tooltip.powerup.pawprintPack"><![CDATA[Paw pack]]></item>
     <item name="zoo.tooltip.powerup.button.open"><![CDATA[Open the bonus menu]]></item>
@@ -102,7 +102,7 @@
       <item name="zoo.toolTip.mail.deleteContact"><![CDATA[Remove player from directory]]></item>
     </category>
     <category name="zoo.tooltip.news">
-      <item name="zoo.tooltip.news.money"><![CDATA[You can now collect %waitingPP% zoo coins at your zoo.]]></item>
+      <item name="zoo.tooltip.news.money"><![CDATA[You can now collect %waitingPP% zoogros at your zoo.]]></item>
       <item name="zoo.tooltip.news.visitors.login"><![CDATA[During your absence, <br>%visitorsAbsence% visitors visited the zoo.]]></item>
       <item name="zoo.tooltip.news.visitors.general"><![CDATA[Currently, <br>%CurrentVisitorsPerHour% visitors visit your zoo every hour.]]></item>
     </category>
@@ -186,7 +186,7 @@
       <item name="zoo.tooltip.collectables.assistantsPage"><![CDATA[Assistants]]></item>
     </category>
     <category name="zoo.tooltip.hud">
-      <item name="zoo.tooltip.hud.money"><![CDATA[You can see how many<br>Zoo Dollars and Pet Pennies you currently own here.]]></item>
+      <item name="zoo.tooltip.hud.money"><![CDATA[You can see how many<br>Zoodollars and Zoogros you currently own here.]]></item>
       <item name="zoo.tooltip.hud.specials"><![CDATA[There you will see how many tools and pawns you own.]]></item>
       <item name="zoo.tooltip.hud.options"><![CDATA[Click to open settings.]]></item>
       <item name="zoo.tooltip.hud.xp"><![CDATA[You currently have %currentxp% ZP.<br>You still need %xp% ZP to level up.]]></item>
